@@ -1,0 +1,47 @@
+body{
+    background-color: bisque;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+h1{
+color: brown;
+background-color: beige;
+border-radius: 10px;
+padding: 20px;
+margin: 20px;
+text-align: center;
+}
+
+iframe{
+    border:10px solid #e5e7eb;
+}
+
+img{
+    border:10px solid #e5e7eb;
+}
+
+.head{
+    color:brown
+}
+
+.reason{
+    color:rgb(34, 111, 255)
+}
+
+table{
+    border: 10px
+}
+
+form{
+    background-color: aliceblue;
+}
+
+#chatluong{
+    color: blueviolet;
+}
+
+#Intro{
+    color: blueviolet;
+}
